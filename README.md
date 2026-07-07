@@ -4,7 +4,7 @@ An interactive **marginal abatement cost curve** tied to project-level financial
 metrics. Every decarbonisation measure is priced two ways at once — as a tonne of
 CO₂e abated, and as a capital project a CFO can rank.
 
-> **[▶ Live demo](https://YOUR-USERNAME.github.io/macc-finance-tool/)**
+> **[▶ Live demo](https://jacob-hub-esg.github.io/macc-finance-tool/)**
 > _(replace with your Pages URL once deployed)_
 
 ## What it does
