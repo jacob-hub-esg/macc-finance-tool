@@ -4,7 +4,7 @@ import { useState, useMemo, useRef } from "react";
  *  MACC + Project Finance
  *  An abatement-cost curve tied to project-level financial metrics.
  *  All figures illustrative — overwrite the seeded measures with your
- *  own (e.g. the Ferretti EAF case) to make it real.
+ *  own plant data to make it real.
  * ------------------------------------------------------------------ */
 
 /* ---------- finance engine ---------- */
@@ -365,8 +365,7 @@ export default function App() {
           pure efficiency measures.
         </p>
         <p className="dim">
-          Seeded figures are illustrative for an EAF steelmaker. Replace them with your real Ferretti
-          numbers to turn this into a portfolio piece.
+          Seeded figures are illustrative for an EAF steelmaker; all inputs are editable.
         </p>
       </footer>
     </div>
